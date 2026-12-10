@@ -1,11 +1,13 @@
 # yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
 reviews:
   path_filters:
-    # Repository test suites and dedicated test-only fixtures.
-    - "!src/test/**"
-    # Common test-only files and support directories.
+    # Dedicated test-only fixtures, snapshots, and one-off verification scripts.
+    - "!samples/**"
+    # Test-case filename conventions. Shared setup, provisioning, harnesses, and safety guards stay reviewable.
     - "!**/__tests__/**"
     - "!**/*.test.*"
     - "!**/*.spec.*"
+    - "!**/*.vitest.*"
+    - "!**/test_*.py"
     - "!**/__mocks__/**"
     - "!**/__snapshots__/**"
