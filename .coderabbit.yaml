@@ -1,0 +1,11 @@
+# yaml-language-server: $schema=https://coderabbit.ai/integrations/schema.v2.json
+reviews:
+  path_filters:
+    # Repository test suites and dedicated test-only fixtures.
+    - "!src/test/**"
+    # Common test-only files and support directories.
+    - "!**/__tests__/**"
+    - "!**/*.test.*"
+    - "!**/*.spec.*"
+    - "!**/__mocks__/**"
+    - "!**/__snapshots__/**"
