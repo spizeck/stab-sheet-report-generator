@@ -1,0 +1,124 @@
+{
+  "skills": {
+    "address-pr-review": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "99f6195175a0ac9e19ec840e0b60114754bb0393f27e8f083cdf8051eb99b09a",
+      "skillPath": "agent/skills/address-pr-review/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "database-change": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "5e0f407626eadad02dbcda9a548e36a844636b1d7e235602c1f6ef90c6bcae67",
+      "skillPath": "agent/skills/database-change/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "database-safety": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "9ba0a7952fe4df9f82184123ad21d350a8d0e9d43212ba3fab42e396ad5e64f2",
+      "skillPath": "agent/skills/database-safety/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "engineering-standards": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "f27f7f35865511452c0cc86c75ac33439719a75d66e1abad55ab2f4375f5b122",
+      "skillPath": "agent/skills/engineering-standards/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "hi-i-m-devin": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "31b1cedcb33f15dcdc33aa289fb7ec0784d12d1a48b70643cde869f61bb8091e",
+      "skillPath": "agent/skills/hi-i-m-devin/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "implement-issue": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "fee38eefd5399775550bddeaf5bf390e504f821bd436ad7cc1bbeb7f3fb15c13",
+      "skillPath": "agent/skills/implement-issue/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "owner-testing": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "3dce570ccb46437493e56a4cc64f5e0978bf970acf2a4421f4955130381c8145",
+      "skillPath": "agent/skills/owner-testing/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "parallel-workspace-management": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "7fef6ef8e35fe4478254414b591e5ec2c8f58f37675fc78ac66ffeec5e1ce617",
+      "skillPath": "agent/skills/parallel-workspace-management/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "payment-safety": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "fc4ba64182b4a0498df26c239a8d18f589be04ae10a12163d276c2647f818b1a",
+      "skillPath": "agent/skills/payment-safety/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "pr-workflow": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "51df0b5233eb5932c6191d4cf9246c1d5f30034e53d2a97f9b36782f5e6584fe",
+      "skillPath": "agent/skills/pr-workflow/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "privacy-consent": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "c2351ef6acd8bbc8eb973c41d554e929f0477d5d2ce3f6682cce9f52a7e564ff",
+      "skillPath": "agent/skills/privacy-consent/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "s3-malware-scan": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "dd764a1ce623c74e6557a5b79dc055c098f912416cea2a5c008fe99bad2da7a4",
+      "skillPath": "agent/skills/s3-malware-scan/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "security-adversarial-test": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "4ea504298077aaa3beaaf96b7e8e5d1158b85703f810312fec5c78ae98c6e09a",
+      "skillPath": "agent/skills/security-adversarial-test/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "security-sensitive-change": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "5152f579a08c4b24184bf80c5030679f771f968da2af007f6648e42572063e3f",
+      "skillPath": "agent/skills/security-sensitive-change/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "slack-report": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "6ef241db8242c3d9d0b0a96d169812b3cf4764182619b092d4cfde983b802caf",
+      "skillPath": "agent/skills/slack-report/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "ui-ux-standards": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "98c18f6ad593c933ee02affd9cd846e304365b67715241ac15ebf1d8eed6fe71",
+      "skillPath": "agent/skills/ui-ux-standards/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    },
+    "web-design-guidelines": {
+      "commit": "939d09093c01134c8d2680c095e706d172f43640",
+      "computedHash": "0bca4ebfd51affb59e64400e4070350a07190f92560215e0489d5631102f573a",
+      "skillPath": "agent/skills/web-design-guidelines/SKILL.md",
+      "source": "spizeck/app-foundations",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
