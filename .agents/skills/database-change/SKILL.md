@@ -1,6 +1,6 @@
 ---
 name: database-change
-description: "Guided procedure for planning and executing a database schema or data change — invariants, expand/contract migration design, verification against clean and migrated databases, and rollback planning. Invoke ONLY at the user's explicit request (e.g. via !database-change) — never auto-invoke this skill. See also the database-safety skill for doctrine."
+description: "Guided procedure for planning and executing a database schema or data change — invariants, expand/contract migration design, verification against clean and migrated databases, and rollback planning. Invoke ONLY at the user's explicit request — never auto-invoke this skill. See also the database-safety skill for doctrine."
 triggers: ["user"]
 metadata:
   devin.from_playbook: "true"
