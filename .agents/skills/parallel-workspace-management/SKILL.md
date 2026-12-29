@@ -45,12 +45,12 @@ Establish:
 Use:
 
 - `git status --short --branch`
-- `git remote get-url origin | sed -E 's#(https?://)[^/@]+@#<redacted>@#'`
+- `git remote get-url origin | sed -E 's#(https?://)[^/@]+@#\1<redacted>@#'`
   — never print unredacted remote URLs; they can carry credentials.
 - `git fetch origin --prune`
 - `git branch -vv`
 - `git worktree list`
-- `git remote show origin | sed -E 's#(https?://)[^/@]+@#<redacted>@#'`
+- `git remote show origin | sed -E 's#(https?://)[^/@]+@#\1<redacted>@#'`
   (the URL lines can carry credentials) or the repository's GitHub page
   to identify the default branch.
 

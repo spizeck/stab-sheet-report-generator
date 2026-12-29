@@ -1,14 +1,13 @@
 ---
 name: address-pr-review
-description: "Triage and address automated PR review findings systematically — classify correctness/security/maintainability findings, fix real defects, decline speculative ones with reasons, and avoid scope expansion. Invoke explicitly when a PR has accumulated reviewer comments."
+description: "Triage and address automated PR review findings systematically — classify correctness/security/maintainability findings, fix real defects, decline speculative ones with reasons, and avoid scope expansion. Invoke ONLY at the user's explicit request (e.g. via !address-pr-review) — never auto-invoke this skill."
 triggers: ["user"]
 metadata:
-  devin:
-    from_playbook: true
-    playbook_id: "playbook-912250452dc54b74be998cb5a71f8260"
-    playbook_macro: "!address-pr-review"
-    playbook_author: "user-51b848b97cde4008933fbc35daa9d47e"
-    playbook_created_at: "2026-09-10T16:32:13.556605+00:00"
+  devin.from_playbook: "true"
+  devin.playbook_id: "playbook-912250452dc54b74be998cb5a71f8260"
+  devin.playbook_macro: "!address-pr-review"
+  devin.playbook_author: "user-51b848b97cde4008933fbc35daa9d47e"
+  devin.playbook_created_at: "2026-09-10T16:32:13.556605+00:00"
 ---
 
 ## Overview

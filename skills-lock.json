@@ -1,15 +1,15 @@
 {
   "skills": {
     "address-pr-review": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "99f6195175a0ac9e19ec840e0b60114754bb0393f27e8f083cdf8051eb99b09a",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "f1bd6bd2de6a57d6a451cea43ac5774c0640dbda8c4ed5bd4989c5837a4f7167",
       "skillPath": "agent/skills/address-pr-review/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
     },
     "database-change": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "5e0f407626eadad02dbcda9a548e36a844636b1d7e235602c1f6ef90c6bcae67",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "2d6b11589856f03096a74a10366f47e8cb7856b71f85fc5ef6c73fe39af4211c",
       "skillPath": "agent/skills/database-change/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -29,15 +29,15 @@
       "sourceType": "github"
     },
     "hi-i-m-devin": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "31b1cedcb33f15dcdc33aa289fb7ec0784d12d1a48b70643cde869f61bb8091e",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "5aa96efdd17716c52451c64e40a4911f2d857a8880bc03321a3ac507cc4a8ab4",
       "skillPath": "agent/skills/hi-i-m-devin/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
     },
     "implement-issue": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "fee38eefd5399775550bddeaf5bf390e504f821bd436ad7cc1bbeb7f3fb15c13",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "f139644a7e4c0ad2bd6f9a09639c4fb7e6e781c70834c89f9e1bc25a895fd3b4",
       "skillPath": "agent/skills/implement-issue/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -50,8 +50,8 @@
       "sourceType": "github"
     },
     "parallel-workspace-management": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "7fef6ef8e35fe4478254414b591e5ec2c8f58f37675fc78ac66ffeec5e1ce617",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "ec4b218b88a571cb91159f11a85eec0421984ab5d558fbb0a1892c9faf0b1e8c",
       "skillPath": "agent/skills/parallel-workspace-management/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -64,8 +64,8 @@
       "sourceType": "github"
     },
     "pr-workflow": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "51df0b5233eb5932c6191d4cf9246c1d5f30034e53d2a97f9b36782f5e6584fe",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "bdef2a809b4abf728a6d984a24f6b8aa405b211cb027e469e20777a12671f744",
       "skillPath": "agent/skills/pr-workflow/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -85,22 +85,22 @@
       "sourceType": "github"
     },
     "security-adversarial-test": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "4ea504298077aaa3beaaf96b7e8e5d1158b85703f810312fec5c78ae98c6e09a",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "93cb392e9f09363b1fbf3e633b259be685f9c5e3b8f431c4875371a07c1e9875",
       "skillPath": "agent/skills/security-adversarial-test/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
     },
     "security-sensitive-change": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "5152f579a08c4b24184bf80c5030679f771f968da2af007f6648e42572063e3f",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "f74ee1859cd82fb46ceb95b7808dda0506e5767d2236a29d0deb917cc6290c45",
       "skillPath": "agent/skills/security-sensitive-change/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
     },
     "slack-report": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "6ef241db8242c3d9d0b0a96d169812b3cf4764182619b092d4cfde983b802caf",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "5486b9aca3979add4c97442658f481f43a750b0b86b09cc156749adabaa9f2e8",
       "skillPath": "agent/skills/slack-report/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -113,8 +113,8 @@
       "sourceType": "github"
     },
     "web-design-guidelines": {
-      "commit": "939d09093c01134c8d2680c095e706d172f43640",
-      "computedHash": "0bca4ebfd51affb59e64400e4070350a07190f92560215e0489d5631102f573a",
+      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
+      "computedHash": "a30dc0780d34cba48014552d5bd88bd5ebd075e16b4a37261d5427a2fedb953d",
       "skillPath": "agent/skills/web-design-guidelines/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"

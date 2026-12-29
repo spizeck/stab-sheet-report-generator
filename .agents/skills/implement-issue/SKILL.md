@@ -1,14 +1,13 @@
 ---
 name: implement-issue
-description: "Implement a GitHub issue end-to-end following the organization workflow — workspace isolation, branch ownership, verification, PR creation, review remediation, and completion reporting. Invoke explicitly when you want the full guided implementation procedure for a well-specified issue."
+description: "Implement a GitHub issue end-to-end following the organization workflow — workspace isolation, branch ownership, verification, PR creation, review remediation, and completion reporting. Invoke ONLY at the user's explicit request (e.g. via !implement-issue) — never auto-invoke this skill."
 triggers: ["user"]
 metadata:
-  devin:
-    from_playbook: true
-    playbook_id: "playbook-c48d253c10a643be868f3f172a78637d"
-    playbook_macro: "!implement-issue"
-    playbook_author: "user-51b848b97cde4008933fbc35daa9d47e"
-    playbook_created_at: "2026-09-10T16:30:56.683496+00:00"
+  devin.from_playbook: "true"
+  devin.playbook_id: "playbook-c48d253c10a643be868f3f172a78637d"
+  devin.playbook_macro: "!implement-issue"
+  devin.playbook_author: "user-51b848b97cde4008933fbc35daa9d47e"
+  devin.playbook_created_at: "2026-09-10T16:30:56.683496+00:00"
 ---
 
 ## Overview
@@ -181,7 +180,10 @@ The GitHub issue and repository documentation are authoritative. Do not guess bu
     Avoid creating unnecessary new Markdown files.
 
 14. **Run the full validation suite**
-    Unless the repository scripts have changed, run:
+    Run the repository's own verification gate first: its AGENTS.md,
+    CONTRIBUTING, or CI workflow names the authoritative checks — those
+    win. Where the repository does not define its own gate, the typical
+    Node/Next.js suite is:
 
     - `npm run format:check`
     - `npm run lint`
@@ -192,6 +194,12 @@ The GitHub issue and repository documentation are authoritative. Do not guess bu
     - `npm run db:validate`
     - `npm run build`
     - `npm audit --audit-level=high`
+
+    Before running any script, confirm it exists (`npm run` lists defined
+    scripts; check `package.json`) — never report a script as run when it
+    does not exist. In non-Node repositories use that stack's equivalent
+    checks instead. Do not skip repository-mandated checks absent from the
+    list above (e.g. rules tests, smoke tests, content validation).
 
     Do not describe tests as passing unless they were actually run.
 
@@ -209,7 +217,11 @@ The GitHub issue and repository documentation are authoritative. Do not guess bu
 
 17. **Create or update the pull request**
     - Open a PR against the repository's default branch.
-    - Include `Closes #<issue number>` in the PR body.
+    - Link the issue using the repository's own convention. Where none is
+      defined: `Closes #<issue number>` only when the PR fully satisfies
+      the issue's acceptance criteria; `Refs #<issue number>` or
+      `Part of #<issue number>` for partial work, with a note of what
+      remains — a merged PR must never silently close an unfinished issue.
     - Include a concise architecture/implementation summary.
     - Include validation results.
     - Include known limitations and intentionally deferred work.

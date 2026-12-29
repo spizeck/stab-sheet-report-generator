@@ -61,5 +61,8 @@ reviewed corrections on top of the pin:
 Refreshing the pin is a deliberate change: fetch `command.md` at the new
 upstream commit, review the diff, re-apply the corrections above, and
 update `references/`, the pinned revision + date, and the hash in an
-app-foundations PR. Distribution is via the organization plugin; there
-is no per-repo install step.
+app-foundations PR. Distribution is via the organization plugin and, for
+non-Devin agents, per-repository installation into `.agents/skills/`
+through the `skills` CLI (`skills-lock.json` pins; refresh downstream
+copies with `npx skills update` after the app-foundations PR merges —
+see `docs/agent-skills-distribution.md`).

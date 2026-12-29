@@ -26,15 +26,20 @@ agent).
   `git status --short --branch`; verify the remote identity without printing
   credentials, for example
   `git remote get-url origin | sed -E 's#(https?://)[^/@]+@#\1<redacted>@#'`;
-  run `git fetch origin --prune`; inspect `git branch -vv`; then compare
-  `git rev-parse HEAD` with `git rev-parse origin/main`. First confirm
+  run `git fetch origin --prune`; inspect `git branch -vv`; resolve the
+  repository's actual default branch with `git remote show origin`
+  (sed-redact it as above — it queries the remote live; do not trust the
+  local `origin/HEAD` symref, which survives default-branch renames and can
+  silently name the old branch; repositories in this organization use both
+  `main` and `master`); then compare
+  `git rev-parse HEAD` with `git rev-parse origin/<default-branch>`. First confirm
   `origin` is the assignment's target repository/PR target; if it is a
   fork, mirror, or ambiguous remote, do not use it as the base — use an
   explicitly designated target remote or stop. Record a sanitized
   repository identity (never a credential-bearing URL), branch/upstream,
-  `HEAD`, fetched target `main`, and exact base SHA.
-- **Branch from the exact freshly fetched target-`main` SHA**, not local
-  `main`, an old checkout, or a second resolution of a moving ref. If an
+  `HEAD`, fetched target default branch, and exact base SHA.
+- **Branch from the exact freshly fetched default-branch SHA**, not local
+  `main`/`master`, an old checkout, or a second resolution of a moving ref. If an
   unmerged PR is a necessary base, document the dependency, its head SHA,
   and the explicit approval for a stacked branch.
 - When someone claims a fix exists elsewhere, fetch first and verify

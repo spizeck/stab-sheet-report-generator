@@ -1,6 +1,6 @@
 ---
 name: security-adversarial-test
-description: "Repeatable adversarial security review of the current repository's implementation against an explicitly authorized non-production target — authorization boundaries, session behavior, input handling, concurrency abuse, and evidence-based findings. Invoke explicitly for pre-launch or periodic adversarial testing."
+description: "Repeatable adversarial security review of the current repository's implementation against an explicitly authorized non-production target — authorization boundaries, session behavior, input handling, concurrency abuse, and evidence-based findings. Invoke ONLY at the user's explicit request — never auto-invoke this skill."
 triggers: ["user"]
 ---
 

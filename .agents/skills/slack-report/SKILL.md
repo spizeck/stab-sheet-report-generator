@@ -42,11 +42,14 @@ Inside PowerShell use `$env:APPDATA`, not `%APPDATA%` — the cmd-style
 form is not expanded by PowerShell:
 
 ```
-# write the message text to $env:TEMP\slack-report-message.txt first, then:
-powershell -NoProfile -ExecutionPolicy Bypass -Command '& "$env:APPDATA\devin\bin\slack-report.ps1" (Get-Content -Raw -Encoding UTF8 "$env:TEMP\slack-report-message.txt")'
+# pick ONE session-unique filename first (e.g. slack-report-message-<random suffix>.txt)
+# and use it for every chunk of this report — never a fixed shared name, or
+# concurrent sessions overwrite each other's reports. Write the message text
+# to that file, then:
+powershell -NoProfile -ExecutionPolicy Bypass -Command '& "$env:APPDATA\devin\bin\slack-report.ps1" (Get-Content -Raw -Encoding UTF8 "$env:TEMP\slack-report-message-<random suffix>.txt")'
 # output includes: ts: 1234567890.123456  — capture it; then overwrite
 # the file with each thread chunk in turn and post with -ThreadTs:
-powershell -NoProfile -ExecutionPolicy Bypass -Command '& "$env:APPDATA\devin\bin\slack-report.ps1" (Get-Content -Raw -Encoding UTF8 "$env:TEMP\slack-report-message.txt") -ThreadTs "1234567890.123456"'
+powershell -NoProfile -ExecutionPolicy Bypass -Command '& "$env:APPDATA\devin\bin\slack-report.ps1" (Get-Content -Raw -Encoding UTF8 "$env:TEMP\slack-report-message-<random suffix>.txt") -ThreadTs "1234567890.123456"'
 ```
 
 ## How to post — cloud / Linux / macOS
@@ -54,12 +57,19 @@ powershell -NoProfile -ExecutionPolicy Bypass -Command '& "$env:APPDATA\devin\bi
 Use curl against `chat.postMessage` with the bot token env var. Example top-level post:
 
 ```bash
-resp=$(curl -s -m 10 -X POST https://slack.com/api/chat.postMessage \
-  -H "Authorization: Bearer $SLACK_DEVELOPMENT_BOT_TOKEN" \
+# Pass the token through a pipe into curl's --config -, never as a command-line
+# argument: process arguments are visible to other local users via ps/proc.
+# printf is a shell builtin here, so the token never enters any process argv.
+resp=$(printf 'header = "Authorization: Bearer %s"\n' "$SLACK_DEVELOPMENT_BOT_TOKEN" | \
+  curl -s -m 10 -X POST https://slack.com/api/chat.postMessage \
+  --config - \
   -H 'Content-Type: application/json; charset=utf-8' \
   --data "$(python3 -c 'import json,sys; print(json.dumps({"channel":"C0C1UCGK78D","text":sys.argv[1]}))' "$MSG")")
 ts=$(printf '%s' "$resp" | python3 -c 'import json,sys; d=json.load(sys.stdin); print(d.get("ts","") if d.get("ok") else "")')
 ```
+
+Never pass the token as a curl `-H` argument — anything in a process's
+command line can be read by other local users while the process runs.
 
 The response JSON contains no credentials, but treat it as untrusted output: check `ok` before proceeding, extract `ts`, and use it as `thread_ts` (with `"reply_broadcast":false`) for each report chunk. For the local file fallback on Linux/macOS, export the token first: `SLACK_DEVELOPMENT_BOT_TOKEN="$(cat ~/.config/devin/secrets/slack-bot-token)"` — never echo it.
 
@@ -68,6 +78,14 @@ If the bot token is missing or Slack returns an error (e.g. `not_in_channel`, `m
 ## Report splitting
 
 Slack messages have practical length limits. Split reports into ordered thread replies of at most ~3000 characters each: split at section boundaries, number the chunks when there are several (`(1/3)`, `(2/3)`…), and post them in order. Never use `reply_broadcast` — thread replies must not echo into the main channel.
+
+## Sensitivity boundary
+
+#development is the organization's private coordination channel, but it is
+still a shared external service. Never post unremediated vulnerability
+reproduction steps, exploit details, credentials, or personal data — keep
+those in-session (or in the private security advisory/issue where one
+exists) and reference them in Slack only as "details in session".
 
 ## Threaded report contents
 

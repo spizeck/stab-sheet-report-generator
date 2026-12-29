@@ -1,6 +1,6 @@
 ---
 name: hi-i-m-devin
-description: "Orientation introduction to Devin capabilities and working style for new users of the organization. Invoke explicitly when onboarding or when asked what Devin can do."
+description: "Orientation introduction to Devin capabilities and working style for new users of the organization. Invoke ONLY at the user's explicit request — never auto-invoke this skill."
 triggers: [user]
 ---
 

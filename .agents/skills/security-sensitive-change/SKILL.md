@@ -1,14 +1,13 @@
 ---
 name: security-sensitive-change
-description: "Guided procedure for changes to authentication, authorization, custom claims, role boundaries, or rules files — requires tests that fail if the control is removed and explicit verification of enforcement points. Invoke explicitly for security-sensitive work."
+description: "Guided procedure for changes to authentication, authorization, custom claims, role boundaries, or rules files — requires tests that fail if the control is removed and explicit verification of enforcement points. Invoke ONLY at the user's explicit request (e.g. via !security-sensitive-change) — never auto-invoke this skill."
 triggers: ["user"]
 metadata:
-  devin:
-    from_playbook: true
-    playbook_id: "playbook-e11891aa818c4f0b84362ff0c89bf031"
-    playbook_macro: "!security-sensitive-change"
-    playbook_author: "user-51b848b97cde4008933fbc35daa9d47e"
-    playbook_created_at: "2026-09-10T16:39:14.477184+00:00"
+  devin.from_playbook: "true"
+  devin.playbook_id: "playbook-e11891aa818c4f0b84362ff0c89bf031"
+  devin.playbook_macro: "!security-sensitive-change"
+  devin.playbook_author: "user-51b848b97cde4008933fbc35daa9d47e"
+  devin.playbook_created_at: "2026-09-10T16:39:14.477184+00:00"
 ---
 
 ## Overview
