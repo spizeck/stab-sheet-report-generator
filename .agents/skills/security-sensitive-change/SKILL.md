@@ -1,6 +1,6 @@
 ---
 name: security-sensitive-change
-description: "Guided procedure for changes to authentication, authorization, custom claims, role boundaries, or rules files — requires tests that fail if the control is removed and explicit verification of enforcement points. Invoke ONLY at the user's explicit request (e.g. via !security-sensitive-change) — never auto-invoke this skill."
+description: "Guided procedure for changes to authentication, authorization, custom claims, role boundaries, or rules files — requires tests that fail if the control is removed and explicit verification of enforcement points. Invoke ONLY at the user's explicit request — never auto-invoke this skill."
 triggers: ["user"]
 metadata:
   devin.from_playbook: "true"

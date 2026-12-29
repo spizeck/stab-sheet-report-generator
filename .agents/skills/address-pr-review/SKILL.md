@@ -1,6 +1,6 @@
 ---
 name: address-pr-review
-description: "Triage and address automated PR review findings systematically — classify correctness/security/maintainability findings, fix real defects, decline speculative ones with reasons, and avoid scope expansion. Invoke ONLY at the user's explicit request (e.g. via !address-pr-review) — never auto-invoke this skill."
+description: "Triage and address automated PR review findings systematically — classify correctness/security/maintainability findings, fix real defects, decline speculative ones with reasons, and avoid scope expansion. Invoke ONLY at the user's explicit request — never auto-invoke this skill."
 triggers: ["user"]
 metadata:
   devin.from_playbook: "true"

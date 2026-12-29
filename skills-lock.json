@@ -1,15 +1,15 @@
 {
   "skills": {
     "address-pr-review": {
-      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
-      "computedHash": "f1bd6bd2de6a57d6a451cea43ac5774c0640dbda8c4ed5bd4989c5837a4f7167",
+      "commit": "9428e66faf2972ab826215dfb5d46e477768839a",
+      "computedHash": "7278fd76d430c53c7fc6754d5c02f36de36cfaa8bc62f8e6ad17aa497a1ed674",
       "skillPath": "agent/skills/address-pr-review/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
     },
     "database-change": {
-      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
-      "computedHash": "2d6b11589856f03096a74a10366f47e8cb7856b71f85fc5ef6c73fe39af4211c",
+      "commit": "9428e66faf2972ab826215dfb5d46e477768839a",
+      "computedHash": "604b02bb93405787e26d7a2eb882771cb1fa5413b393a437f1b9c6bff4942ac1",
       "skillPath": "agent/skills/database-change/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -36,8 +36,8 @@
       "sourceType": "github"
     },
     "implement-issue": {
-      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
-      "computedHash": "f139644a7e4c0ad2bd6f9a09639c4fb7e6e781c70834c89f9e1bc25a895fd3b4",
+      "commit": "9428e66faf2972ab826215dfb5d46e477768839a",
+      "computedHash": "da1757170447c65a636febecb32ec2cf48a2db79f90d0f908056340e9a655232",
       "skillPath": "agent/skills/implement-issue/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"
@@ -92,8 +92,8 @@
       "sourceType": "github"
     },
     "security-sensitive-change": {
-      "commit": "63f866478ad8de90e2856cfa50a0bf37d9f60f8f",
-      "computedHash": "f74ee1859cd82fb46ceb95b7808dda0506e5767d2236a29d0deb917cc6290c45",
+      "commit": "9428e66faf2972ab826215dfb5d46e477768839a",
+      "computedHash": "0ce35063779cfc9dc590e08eb3ffdd85de22031d41797dcffc6c6219171fc661",
       "skillPath": "agent/skills/security-sensitive-change/SKILL.md",
       "source": "spizeck/app-foundations",
       "sourceType": "github"

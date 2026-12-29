@@ -1,6 +1,6 @@
 ---
 name: implement-issue
-description: "Implement a GitHub issue end-to-end following the organization workflow — workspace isolation, branch ownership, verification, PR creation, review remediation, and completion reporting. Invoke ONLY at the user's explicit request (e.g. via !implement-issue) — never auto-invoke this skill."
+description: "Implement a GitHub issue end-to-end following the organization workflow — workspace isolation, branch ownership, verification, PR creation, review remediation, and completion reporting. Invoke ONLY at the user's explicit request — never auto-invoke this skill."
 triggers: ["user"]
 metadata:
   devin.from_playbook: "true"
@@ -182,7 +182,7 @@ The GitHub issue and repository documentation are authoritative. Do not guess bu
 14. **Run the full validation suite**
     Run the repository's own verification gate first: its AGENTS.md,
     CONTRIBUTING, or CI workflow names the authoritative checks — those
-    win. Where the repository does not define its own gate, the typical
+    win. Repository-mandated checks are the floor, not the ceiling: where the repository's own gate covers only part of the validation surface (e.g. CI runs security-rules tests but no lint or build), the applicable standard checks below still run for everything the repository gate does not cover. Where the repository does not define its own gate at all, the typical
     Node/Next.js suite is:
 
     - `npm run format:check`
